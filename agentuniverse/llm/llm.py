@@ -197,7 +197,7 @@ class LLM(ComponentBase):
             params = {}
         return self.as_langchain().bind(**params)
 
-    @trace_llm
+    # @trace_llm
     def call(self, *args: Any, **kwargs: Any):
         """Run the LLM."""
         try:
